@@ -1,0 +1,5 @@
+/target/
+/data/src/
+/data/pkg/
+/data/*.pkg.tar.*
+/.qmlls.ini

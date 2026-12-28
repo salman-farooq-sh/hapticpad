@@ -1,0 +1,17 @@
+[Unit]
+Description=Restore haptic touchpad settings
+ConditionPathExists=/etc/hapticpad.conf
+# Run after waking up. At boot, hapticpad.rules starts this service.
+After=suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/hapticpad restore
+TimeoutStartSec=15s
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target

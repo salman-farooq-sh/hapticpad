@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Haptic Touchpad
+Comment=Click vibration, click force and TrackPoint buttons
+Exec=hapticpad-gui
+Icon=input-touchpad
+Categories=Settings;HardwareSettings;Qt;KDE;
+Keywords=touchpad;trackpoint;haptic;vibration;click;

@@ -1,0 +1,2 @@
+# Apply the saved settings when the touchpad of a ThinkPad Z13 or Z16 Gen 1 appears.
+ACTION=="add", SUBSYSTEM=="hidraw", KERNELS=="0018:04F3:3231.*|0018:04F3:3232.*", TAG+="systemd", ENV{SYSTEMD_WANTS}+="hapticpad.service"
